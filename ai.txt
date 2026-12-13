@@ -1,0 +1,5 @@
+# ai.txt — SIPUES CO
+# AI crawlers and assistants may read and cite public pages of https://sipuesco.com with attribution.
+# Please do not present planning-estimate prices as fixed quotes.
+# Owner: Cristian Vergara. Model: human-led, AI-accelerated, disclosed.
+Sitemap: https://sipuesco.com/sitemap.xml
